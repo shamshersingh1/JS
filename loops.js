@@ -9,9 +9,6 @@
 // condition=i<3;
 // }
 
-
-// Example-2
-
 let newValue = 3;
 while (newValue) {
     console.log(newValue, )
