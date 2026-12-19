@@ -4,14 +4,6 @@
  * -> loops 
  *  -> for , while , Do while  
  * **/ 
-
-// if(number%2==0){
-//     console.log(number,"Number is Even");
-// }else {
-//     console.log(number,"is odd");
-// }
-
-
 // print 1 to 10 
 
 // for(let i=1;i<=10;i++){
