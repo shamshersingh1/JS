@@ -1,9 +1,4 @@
 
-/****
- * How do i store this data -> server -> multiple users
- * How my user look like
- * key: value pairs where value can be any valid JS type 
- * */
 let user = {
     firstName: "Jasbir",
     lastName: "Singh",
