@@ -9,7 +9,6 @@ let user = {
     hobbies: ["Reading", "sports", "music"],
     isAdult :true
 };
-// print
 console.log("obj",user);
 console.log("````````````````````````");
 // access a key  -. . operator
