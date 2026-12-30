@@ -5,8 +5,6 @@
  *  -> for , while , Do while  
  * **/ 
 
-// print 10 to 1 
-
 // let i=10;
 // while(i>0){
 //     console.log("Number is",i);
