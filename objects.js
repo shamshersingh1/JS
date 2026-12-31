@@ -11,7 +11,6 @@ let user = {
 };
 console.log("obj",user);
 console.log("````````````````````````");
-// access a key  -. . operator
 console.log("firstName",user.firstName);
 console.log("age",user.age);
 console.log("second hobby",user.hobbies[1])
